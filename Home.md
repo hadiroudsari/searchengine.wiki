@@ -1,6 +1,5 @@
 Welcome to the searchengine wiki!
-# idea:
-# Enterprise Full text bloom filter based search engine
+# Idea: Enterprise Full text bloom filter based search engine
 
  ## current status:
  
