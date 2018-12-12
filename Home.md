@@ -10,8 +10,6 @@ This search engine uses Swing as a desktop user interface.it just search charact
 This search engine uses PostgreSql as a database, but it will be change to other database soon.
 ***
 
-
-***
 This search engine uses Bloom-Filter data structure to store data in database as a array.now these array is in fixed predefined size but the size should be dynamic.
 
 ***
